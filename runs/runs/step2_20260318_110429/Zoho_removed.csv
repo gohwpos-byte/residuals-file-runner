@@ -1,0 +1,253 @@
+Processor,Outside Agents,Inside Agent,Sales Id,Merchant Number,Account Name,Account Status,Date Approved,Date Closed,Commission Amount,Commission Pay Date,ClawBack Amount,ClawBack Date,Extra Bonus Amount,Extra Bonus Date,Extra Bonus Account,Clawback Extra Bonus Amount,Clawback Extra Bonus Date,Commission Amount (Inside),Commission Pay Date (Inside),Clawback Amount (Inside),Clawback Date (Inside),PCI Amnt,Annual PCI Fee Month to Charge,Monthly Minimum MPA,Wireless Fee MPA,Valor Portal Access MPA (Terminal),Valor Portal Access on Add-on Terminal,Valor Virtual Terminal MPA (Gateway),Valor eCommerce MPA,TSYS Monthly Service
+Fiserv,,,1601,510165181113036,Pat's Doors,Approved,2025-12-31,,,,,,,,False,,,,,,,20.0,2.0,0.0,0.0,0.0,,,,0.0
+Fiserv,Chris Dreiling 0152,,0152,510165181112962,El Gauchito Del Sur,Closed,2025-12-17,2025-12-18,,,,,,,False,,,,,,,99.0,2.0,25.0,0.0,0.0,,,,0.0
+Fiserv,,Hubwallet,1500,510165181112939,Escondido Tires,Approved,2025-11-14,,,,,,,,False,,,,,,,69.0,1.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Hubwallet,1500,510165180403149,Shure-step.com,Approved,2025-11-14,,,,,,,,False,,,,,,,70.0,1.0,20.0,,0.0,,,,0.0
+Fiserv,,Hubwallet,1501,510165181112855,"Spotless Cleaners FL, LLC",Approved,2025-10-24,,,,,,,,False,,,,,,,99.0,12.0,20.0,0.0,0.0,,,,0.0
+TSYS,,Hubwallet,1500,39300983834275,Pizza Delicious,Approved,2025-09-30,,,,,,,,False,,,,,,,0.0,11.0,0.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112624,Luter Tires,Approved,2025-09-18,,,,,,,,False,,,,,,,79.0,11.0,20.0,0.0,5.0,0.0,0.0,0.0,0.0
+Fiserv,,Brandon Casillas,5030,510165181112582,THE BVRLY,Approved,2025-09-09,,,,,,,,False,,,,,,,50.0,11.0,0.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112566,Junior Tires,Approved,2025-09-03,,,,,,,,False,,,,,,,65.0,10.0,15.0,0.0,,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112533,Kalyn Salon & Barbershop,Approved,2025-08-26,,,,,,,,False,,,,,,,79.0,10.0,20.0,0.0,5.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112509,Mailbox Plus,Approved,2025-08-18,,,,,,,,False,,,,,,,49.0,10.0,20.0,,4.0,,,,0.0
+Fiserv,,Brandon Casillas,4030,510165181112491,Paumar Dermo Group,Closed,2025-08-18,2025-12-09,,,,,,,False,,,,,,,79.0,10.0,0.0,0.0,,,,,0.0
+Fiserv,,Hubwallet,1500,510165181112475,Hana Bottle Shop LLC,Approved,2025-08-12,,,,,,,,False,,,,,,,45.0,10.0,20.0,,,,,,
+TSYS,,Hubwallet,127806,39300983806877,Hubwallet,Approved,2025-06-26,,,,,,,,False,,,,,,,,8.0,,,,,,,
+TSYS,,Hubwallet,1500,39300983806612,Fat Burger,Approved,2025-06-25,,,,,,,,False,,,,,,,,8.0,,,,,,,
+Fiserv,,Hubwallet,1601,510165180403131,National Fair Housing Alliance,Approved,2025-06-26,,,,,,,,False,,,,,,,25.0,8.0,10.0,0.0,,,,,0.0
+Fiserv,,Hubwallet,1601,510165181112376,El Compadre Western Wear,Approved,2025-06-20,,,,,,,,False,,,,,,,70.0,8.0,25.0,0.0,0.0,,,,0.0
+Fiserv,,Hubwallet,1500,510165181112368,Circle of Hope Foundation,Approved,2025-06-18,,,,,,,,False,,,,,,,0.0,8.0,0.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,5030,510165181112350,HuRook,Approved,2025-06-18,,,,,,,,False,,,,,,,50.0,8.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112269,Mr. Lopez Tire Shop,Approved,2025-06-06,,,,,,,,False,,,,,,,79.0,8.0,20.0,0.0,,,,,0.0
+Fiserv,,Brandon Casillas,3030,510165181112194,Big Yeti,Closed,2025-05-23,2025-11-04,,,,,,,False,,,,,,,79.0,7.0,20.0,0.0,0.0,,,,
+TSYS,,,1701,39300983799346,Fat Burger,Approved,2025-05-20,,,,,,,,False,,,,,,,,7.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181112129,SORYA ASIAN MARKET,Approved,2025-05-20,,,,,,,,False,,,,,,,79.0,7.0,20.0,0.0,7.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112111,Sonice Party Inc,Closed,2025-05-20,2025-10-01,,,,,,,False,,,,,,,59.0,7.0,20.0,,,,0.0,0.0,0.0
+Fiserv,,Sergio,1601,510165181112103,Hair We Go,Approved,2025-05-15,,,,,,,,False,,,,,,,65.0,7.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181112095,Sonice Party Inc,Approved,2025-05-14,,,,,,,,False,,,,,,,59.0,7.0,25.0,0.0,0.0,,,,0.0
+TSYS,,TMS,0000,39300983797779,Alexandria Nails,Closed,2025-05-09,2025-11-04,,,,,,,False,,,,,,,0.0,7.0,0.0,0.0,5.0,,10.0,,10.0
+Fiserv,,Brandon Casillas,4030,510165181112053,Mi Pueblo Meat Market,Approved,2025-05-08,,,,,,,,False,,,,,,,70.0,7.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,TMS,1500,510165181112046,"Hawk Truck Repair, LLC",Approved,2025-05-07,,,,,,,,False,,,,,,,99.0,7.0,25.0,17.0,5.0,,,,0.0
+Fiserv,,TMS,1603,510165181112012,Antioch Gift Shop,Approved,2025-05-01,,,,,,,,False,,,,,,,79.0,7.0,20.0,0.0,0.0,,,,0.0
+Fiserv,Chris Dreiling 0152,,0152,510165180204067,C & P Growers Inc,Approved,2025-04-16,,,,,,,,False,,,,,,,99.0,6.0,25.0,0.0,0.0,,,,0.0
+Fiserv,,TMS,1500,510165181111865,Empire Beauty,Approved,2025-03-11,,,,,,,,False,,,,,,,50.0,5.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,TMS,1500,510165181111873,Empire Beauty,Approved,2025-03-11,,,,,,,,False,,,,,,,50.0,5.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181111857,Valley Variety,Approved,2025-03-10,,,,,,,,False,,,,,,,59.0,5.0,20.0,0.0,5.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181111840,Mesa Alterations,Approved,2025-03-04,,,,,,,,False,,,,,,,79.0,5.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181111832,DUK CLIPPER HAIR SALON,Approved,2025-02-18,,,,,,,,False,,,,,,,79.0,4.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,2030,510165181111790,Jason Tires,Closed,2025-02-03,2025-09-05,,,,,,,False,,,,,,,79.0,4.0,20.0,0.0,0.0,,,,
+Fiserv,,Rameez,1603,510165181111774,Major Mart,Closed,2025-01-27,2025-06-10,,,,,,,False,,,,,,,75.0,,25.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,2030,510165181111766,H & M Market,Closed,2025-01-23,2025-09-05,,,,,,,False,,,,,,,59.0,3.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,2030,510165181111642,Greentown Pantry,Approved,2025-01-08,,,,,,,,False,,,,,,,79.0,3.0,20.0,0.0,0.0,,,,0.0
+TSYS,,Brandon Casillas,4030,39300983765081,Buckhorn Discount Liquors,Approved,2025-01-03,,,,,,,,False,,,,,,,0.0,3.0,0.0,0.0,0.0,,,,0.0
+Fiserv,,,1503,510165181111618,"Kabob Castle, LLC",Approved,2025-01-02,,,,,,,,False,,,,,,,50.0,3.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,4030,510165181111469,Blue Bird Cigar Lounge,Approved,2024-12-16,,,,,,,,False,,,,,,,69.0,2.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,4030,510165181111394,GM Smoke Shop,Approved,2024-11-27,,,,,,,,False,,,,,,,79.0,1.0,20.0,0.0,0.0,,,,
+Fiserv,Kevork Masdarian 1001,,1001,510165181111311,Eastside Neurology Inc.,Approved,2024-11-05,,,,,,,,False,,,,,,,99.0,1.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,5030,510165181111303,Phone Repair Gift and Gadgets,Approved,2024-11-05,,,,,,,,False,,,,,,,79.0,1.0,20.0,0.0,0.0,,,,
+Fiserv,,,1604,510165181111295,Street Talk,Closed,2024-11-04,2025-07-03,,,,,,,False,,,,,,,69.0,,20.0,0.0,0.0,,,,
+Fiserv,,,1604,510165181111287,Cellaxs Phone Repair,Closed,2024-11-04,2025-07-03,,,,,,,False,,,,,,,69.0,,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,4030,510165181111253,Bargain Bin & Beyond,Approved,2024-10-29,,,,,,,,False,,,,,,,79.0,12.0,20.0,0.0,0.0,,,,0.0
+Fiserv,,Brandon Casillas,5030,510165181111261,JL Custom Jackets,Approved,2024-10-29,,,,,,,,False,,,,,,,79.0,12.0,20.0,0.0,0.0,,,,
+Fiserv,,,1603,510165181111204,Mediterranean Food Market,Approved,2024-10-23,,,,,,,,False,,,,,,,59.0,12.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,2030,510165181111170,LD Health LLC,Approved,2024-10-23,,,,,,,,False,,,,,,,79.0,12.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,4030,510165181111154,Parkway Lounge,Approved,2024-10-22,,,,,,,,False,,,,,,,79.0,12.0,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,4030,510165181111147,Global Smoke and Vape Shop,Approved,2024-10-22,,,,,,,,False,,,,,,,79.0,12.0,20.0,0.0,0.0,,,,
+Fiserv,,Caitlyn,1601,510165181111030,Quik Smog,Approved,2024-10-01,,,,0.0,,,,False,,,,,,,65.0,12.0,25.0,0.0,0.0,,,,
+TSYS,,Sergio,1601,39300983746214,Transmission Experts,Approved,2024-10-17,,,,,,,,False,,,,,,,70.0,12.0,25.0,0.0,0.0,,,,5.0
+Fiserv,,Brandon Casillas,2030,510165181110917,Yuba City Truck Repair Tire and Lube,Closed,2024-09-10,2025-03-05,,,0.0,,,,False,,,,,,,79.0,,20.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,2030,510165181110883,Super Stich Alteration LLC,Approved,2024-09-05,,,,,,,,False,,,,,,,79.0,11.0,20.0,0.0,0.0,,,,
+Fiserv,,,1500,510165181110875,Dyers Co,Approved,2024-09-05,,,,,,,,False,,,,,,,149.0,11.0,25.0,0.0,0.0,,,,
+Fiserv,,Brandon Casillas,3030,510165181111212,El Sabor Del Taco,Approved,2024-10-24,,,,,,,,False,,,,,,,79.0,12.0,20.0,17.0,,,,,
+Fiserv,,Rameez,1604,510165181110586,Flower City Restaurant,Approved,2024-07-17,,,,,,,,False,,,,,,,59.0,9.0,20.0,0.0,,,,,0.0
+Fiserv,Chris Dreiling 0152,,0152,510165181110552,11th Street Automotive,Approved,2024-07-10,,500.0,,,,,,False,,,,,,,99.0,9.0,25.0,,,,,,
+Fiserv,,Edna,1500,510165181110511,Kaveri Indian Cuisine,Closed,2024-06-28,2025-05-06,,,,,,,False,,,,,,,79.0,,25.0,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181110537,Homestead Liquor,Closed,2024-07-02,2025-09-08,,,,,,,False,,,,,,,79.0,9.0,25.0,,,,,,
+Fiserv,,Edna,1500,510165181110495,Tomo Massage & Spa,Declined,2024-06-26,2024-07-01,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110461,House of Chocolates and Candies,Approved,2024-06-24,,,,,,,,False,,,,,,,79.0,8.0,20.0,0.0,,,,,0.0
+Fiserv,,Brandon Casillas,2030,510165181110503,Mountain Side Auto Repair,Approved,2024-06-26,,,,,,,,False,,,,,,,79.0,8.0,20.0,0.0,,,,,
+Fiserv,,,1601,510165181110404,Hair Salon by S & D,Approved,2024-06-07,,,,,,,,False,,,,,,,20.0,8.0,25.0,0.0,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110347,Kitchen & Granite Depot,Approved,2024-05-23,,,,0.0,,,,False,,,,,,,79.0,6.0,20.0,0.0,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110396,Freemans Barber Shop,Approved,2024-06-06,,,,,,,,False,,,,,,,79.0,8.0,20.0,0.0,,,,,
+Fiserv,,Brandon Casillas,4030,510165181110354,1B Beauty Supply,Approved,2024-05-24,,,,,,,,False,,,,,,,79.0,7.0,20.0,0.0,,,,,
+Fiserv,,Edna,1604,510165181110321,May's Gluten Free Market,Approved,2024-05-15,,,,,,,,False,,,,,,,39.0,7.0,20.0,0.0,,,,,
+Fiserv,,Brandon Casillas,2030,510165180308546,KassaLaurell Uniforms,Approved,2024-05-09,,,,,,,,False,,,,,,,79.0,7.0,20.0,0.0,,,,,
+Fiserv,,,1501,510165181110313,India In Style,Approved,2024-05-05,,,,,,,,False,,,,,,,99.0,7.0,20.0,0.0,,,,,
+Fiserv,,,1601,510165181110297,Mailbox Plus,Approved,2024-05-03,,,,,,,,False,,,,,,,49.0,7.0,20.0,0.0,,,,,
+Fiserv,,,1601,510165181110289,Mailbox Plus,Approved,2024-05-03,,,,,,,,False,,,,,,,49.0,7.0,25.0,0.0,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110271,Yuba City Truck Repair Tire and Lube,Closed,2024-05-02,2024-08-05,,,0.0,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,TMS,1500,510165180403065,"Red Ribbon Cake & Coffee Shop, Inc",Closed,2024-04-29,2024-11-13,,,,,,,False,,,,,,,50.0,,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110214,"Koncepts Salon, Spa & Barber",Approved,2024-04-21,,,,,,,,False,,,,,,,79.0,6.0,20.0,0.0,,,,,
+Fiserv,,Brandon Casillas,5030,510165181110222,Mom and Me,Approved,2024-04-25,,0.0,,0.0,,,,False,,,,,,,79.0,6.0,20.0,0.0,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110180,Statens Appliances,Closed,2024-04-09,2024-08-13,0.0,,0.0,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Edna,1603,510165181110107,La Princesse Medical Spa & Salon,Approved,2024-03-28,,,,,,,,False,,,,,,,75.0,5.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181110008,Only Fins HTX,Approved,2024-03-18,,,,,,,,False,,,,,,,79.0,5.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109968,GLOBAL SMOKE & VAPE SHOP,Approved,2024-03-08,,,,,,,,False,,,,,,,29.0,5.0,,,,,,,
+Fiserv,,Rameez,1603,510165181109976,Gyro & Kabob Grill,Closed,2024-03-10,2026-02-05,,,,,,,False,,,,,,,59.0,5.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109950,DFW,Approved,2024-02-29,,,,0.0,,,,False,,,,,,,59.0,4.0,,,,,,,
+Fiserv,,Charles,1601,510165181109943,Northshore Tailoring II,Approved,2024-02-28,,,,,,,,False,,,,,,,39.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181109935,Freemans Barber Shop,Approved,2024-02-19,,,,,,,,False,,,,,,,79.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,5030,510165181109927,Phone Fix Accessories,Approved,2024-02-19,,,,,,,,False,,,,,,,79.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109919,White Dragon Oriental Store,Approved,2024-02-14,,,,,,,,False,,,,,,,79.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109893,Leidys Flower Boutique,Approved,2024-02-09,,,,,,,,False,,,,,,,79.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165180308512,Friendly Auto Plex,Approved,2024-02-09,,,,,,,,False,,,,,,,50.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181109885,Envy Nails,Approved,2024-02-07,,,,,,,,False,,,,,,,79.0,4.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109869,Antonellas Boutique,Approved,2024-01-31,,,,,,,,False,,,,,,,79.0,3.0,,,,,,,
+Fiserv,,Edna,1603,510165181109836,Palms Liquor Store,Approved,2023-12-22,,,,,,,,False,,,,,,,59.0,2.0,,,,,,,
+Fiserv,,Austin,1603,510165181109828,New Delhi Chaat Inc,Approved,2023-12-18,,,,,,,,False,,,,,,,45.0,2.0,,,,,,,
+Fiserv,,Edna,1601,510165181109810,Victory Muffler Shop,Approved,2023-12-11,,0.0,,0.0,,,,False,,,,,,,49.0,2.0,,,,,,,
+Fiserv,,Edna,1601,510165181109802,Victory Muffler Shop,Closed,2023-12-11,2025-04-09,0.0,,0.0,,,,False,,,,,,,49.0,,,,,,,,
+Fiserv,,Edna,2010,510165181109794,PHONE REPAIR TECH,Approved,2023-12-06,,,,,,,,False,,,,,,,69.0,2.0,,,,,,,
+Fiserv,,Edna,2010,510165181109786,Pro Image,Closed,2023-12-01,2024-06-10,,,,,,,False,,,,,,,50.0,,,,,,,,
+Fiserv,,Edna,2010,510165181109778,Pro Image,Closed,2023-12-01,2024-04-04,,,,,,,False,,,,,,,50.0,,,,,,,,
+Fiserv,,Brandon Casillas,3030,510165181109752,Los Elotones Changarrin,Approved,2023-11-01,,0.0,,0.0,,,,False,,,,,,,79.0,1.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181109737,Higher Education,Approved,2023-10-31,,,,,,,,False,,,,,,,79.0,12.0,,,,,,,
+Fiserv,,Edna,2010,510165181109745,RAPID PRINTING,Approved,2023-10-31,,,,,,,,False,,,,,,,29.0,12.0,,,,,,,
+Fiserv,,Brandon Casillas,5030,510165181109711,SSK Wireless Inc,Approved,2023-10-24,,,,,,,,False,,,,,,,79.0,12.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109729,FOREST BEAUTY SUPPLY,Approved,2023-10-26,,,,,,,,False,,,,,,,79.0,12.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109703,Cala Market,Approved,2023-10-20,,,,,,,,False,,,,,,,79.0,12.0,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165180308504,Redline Registration Services,Closed,2023-10-13,2025-05-06,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181109695,K Alteration Shop,Approved,2023-10-12,,,,,,,,False,,,,,,,79.0,12.0,,,,,,,
+Fiserv,,Edna,1603,510165181109679,LA RANCHERITA MEAT MARKET,Closed,2023-10-04,2025-05-06,,,,,,,False,,,,,,,60.0,,,,,,,,
+Fiserv,,Brandon Casillas,3030,510165181109661,Lavender Massage & Spa,Closed,2023-10-04,2024-01-03,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,5030,510165181109687,Taqueria D Los Fuentes,Closed,2023-10-04,2023-11-08,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165181109653,Huong Viet Restaurant,Approved,2023-09-27,,,,,,,,False,,,,,,,50.0,11.0,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109646,Designer Fragrance Warehouse,Closed,2023-09-26,2024-04-02,,,0.0,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,2030,510165180308496,Tom's Smoky Mountain Tea,Approved,2023-09-20,,,,,,,,False,,,,,,,79.0,11.0,,,,,,,
+Fiserv,,Edna,1604,510165181109638,VIET KITCHEN SAIGON,Closed,2023-09-18,2024-05-14,,,,,,,False,,,,,,,59.0,,,,,,,,
+Fiserv,,,1602,510165181109620,Sinfully Delicious and Perfect Dinner LLC,Closed,2023-09-11,2023-09-14,,,,,,,False,,,,,,,29.0,,,,,,,,
+Fiserv,,Sergio,1602,510165181109612,Shelbi Aesthetics and Wellness Inc,Approved,2023-09-06,,,,,,,,False,,,,,,,79.0,11.0,,,,,,,
+Fiserv,,Brandon Casillas,5030,510165181109604,El Super Taco,Closed,2023-09-05,2023-11-08,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,,Brandon Casillas,4030,510165181109596,Sunshine Deli-cious,Approved,2023-09-04,,,,,,,,False,,,,,,,79.0,11.0,,,,,,,
+Fiserv,,,1500,510165180111011,Test Sccount,Approved,2025-11-14,,,,,,,,False,,,,,,,,,,,,,,,
+Fiserv,GRA 1002,Edna,1500,510165180987654,Test Account Only #1,Approved,2025-12-12,,500.0,2025-10-06,500.0,2025-10-07,,,False,,,,,,,99.0,1.0,,,,,,,
+Fiserv,Max Sinovoi,Caitlyn,9999,510165180123456,Test Account Only #2,Approved,2025-02-01,,999.0,2025-10-13,,,,,False,,,,,,,99.0,4.0,,,,,,,
+TSYS,,Hayley Penrose,IS25,39300983865444,Dectile Apparels LLC,Closed,2026-02-19,2026-02-24,,,,,,,False,,,150.0,,,,79.0,4.0,25.0,,0.0,,,,10.0
+TSYS,,Edgar Guiterrez,IS24,39300983862599,F & Y Deli Grocery 1 Inc.,Closed,2026-02-06,2026-02-16,,,,,,,False,,,150.0,,,,79.0,4.0,25.0,0.0,5.0,,,,5.0
+TSYS,,Edgar Guiterrez,IS24,39300983862581,Mi Bakery & Cafe 1,Closed,2026-02-09,2026-02-16,,,,,,,False,,,150.0,,,,79.0,4.0,25.0,0.0,5.0,,,,5.0
+TSYS,,Edgar Guiterrez,IS24,39300983862201,King Columbus Gourmet Deli,Closed,2026-02-09,2026-02-16,,,,,,,False,,,150.0,,,,79.0,4.0,25.0,0.0,5.0,,,,5.0
+TSYS,,Edgar Guiterrez,IS24,39300983859512,Ramirez Grocery Store 1,Closed,2026-01-22,2026-02-10,,,,,,,False,,,150.0,,,,79.0,3.0,25.0,0.0,5.0,,,,5.0
+TSYS,,Diego Odar,IS22,39300983858936,Peerless Electrical Contracting,Closed,2026-01-21,2026-02-04,,,,,,,False,,,150.0,,,,79.0,3.0,25.0,0.0,5.0,,,,5.0
+TSYS,,Hayley Penrose,IS25,39300983857136,Bellagio Pizza Subs,Closed,2026-01-08,2026-01-14,,,,,,,False,,,150.0,,,,79.0,3.0,25.0,0.0,,,,,5.0
+TSYS,,Edgar Guiterrez,IS24,39300983856930,Quinley's Bee Wrangling,Closed,2026-01-07,,,,,,,,False,,,150.0,2026-02-23,,,79.0,3.0,25.0,0.0,,,,,10.0
+TSYS,,Edgar Guiterrez,IS24,39300983856955,Quinley's Bee Wrangling,Closed,2026-01-07,,,,,,,,False,,,150.0,2026-02-23,,,79.0,3.0,25.0,0.0,5.0,,,,5.0
+Fiserv,,Brandon Casillas,IS20,510165181112954,Mia's Flower Shop and Party Balloons,Closed,2025-12-09,2026-02-11,,,,,,,False,,,150.0,2025-12-23,150.0,2026-02-23,79.0,2.0,25.0,0.0,0.0,,,,0.0
+TSYS,,Brandon Casillas,IS20,39300983846295,Miguel's Catering,Closed,2025-11-07,2025-11-27,,,,,,,False,,,150.0,2025-11-21,150.0,2025-12-22,79.0,1.0,20.0,,5.0,,10.0,,9.0
+Fiserv,John Ohodnicki,,JO06,510165181112483,El Bronco Ranch Market,Closed,2025-08-14,2025-08-18,500.0,,,,,,False,,,,,,,0.0,10.0,20.0,,,,,,
+TSYS,Steven Henriquez,,SH04,39300983862417,4-D Plumbing LLC,Closed,2026-02-09,2026-02-25,500.0,2026-02-20,,,,,False,,,,,,,79.0,4.0,25.0,0.0,,,10.0,,4.0
+TSYS,Mario Pacheco,,MP03,39300983856138,El Pulgarcito Mini Market,Closed,2026-01-05,2026-01-08,500.0,,,,,,False,,,,,,,50.0,3.0,25.0,0.0,5.0,,,,15.0
+Fiserv,Patrick Starkey,,PS10,510165181113010,Sea Level Designs,Closed,2025-12-29,2026-02-05,700.0,,,,,,False,,,,,,,79.0,2.0,0.0,0.0,0.0,,,,0.0
+TSYS,Chris Jenish,,CJ02,39300983854273,GG & J Food Center 1,Closed,2025-12-18,2026-01-14,700.0,2025-12-30,700.0,2026-02-20,,,False,,,,,,,99.0,2.0,25.0,0.0,5.0,,,,5.0
+Fiserv,Patrick Starkey,,PS10,510165180403156,Advanced Deburring & Finishing,Closed,2025-11-24,2025-11-26,500.0,,,,,,False,,,,,,,0.0,1.0,0.0,0.0,,,0.0,,0.0
+TSYS,Jimmy Ferriss,,JF04,39300983844530,Carrie's Bakery & Jewelry,Closed,2025-11-03,2026-01-07,500.0,,,,,,False,,,,,,,79.0,1.0,0.0,0.0,5.0,,,,8.0
+TSYS,Chris Azizian,,CA01,39300983843128,Sophiscosmetics7,Closed,2025-10-28,,600.0,2025-11-21,,,,,False,,,,,,,79.0,12.0,0.0,0.0,5.0,,,,10.0
+TSYS,Glenn Galgano,,GG35,39300983839894,Cafe Tropical Deli Restaurant,Closed,2025-10-15,2026-01-08,600.0,,,,,,False,,,,,,,50.0,12.0,25.0,,0.0,,,,5.0
+TSYS,Martha Hernandez,,MH06,39300983838995,Border Foundry Restaurant,Closed,2025-10-09,2025-10-24,600.0,,,,,,False,,,,,,,50.0,12.0,0.0,0.0,0.0,,,,15.0
+Fiserv,Patrick Starkey,,PS50,510165180308611,Bullard Fence,Closed,2025-10-08,2025-10-10,500.0,,,,,,False,,,,,,,79.0,11.0,0.0,0.0,,,10.0,,0.0
+TSYS,Tony Gallo,,TG37,39300983833301,Super Mercado Sanchez,Closed,2025-09-25,2025-12-17,500.0,,,,,,False,,,,,,,50.0,11.0,25.0,,,,,,14.0
+TSYS,Chris Jenish,,CJ22,39300983829580,Reyes Grocery,Closed,2025-09-18,2025-10-13,500.0,2025-10-07,500.0,2025-10-22,,,False,,,,,,,99.0,11.0,25.0,,,,,,10.0
+TSYS,Martha Hernandez,,MH06,39300983827295,Glorietas Galletas y Postres,Closed,2025-09-08,2026-01-16,500.0,,,,,,False,,,,,,,50.0,11.0,20.0,,5.0,,,,5.0
+Fiserv,David Akbarpour,,DA34,510165181112574,Sami Import Export Wholesale,Closed,2025-09-05,2025-12-03,,,,,,,False,,,,,,,0.0,11.0,,,,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165180308595,Quest Pediatric Dentistry Opelousas,Closed,2025-09-03,2025-09-10,500.0,,,,,,False,,,,,,,0.0,11.0,0.0,0.0,0.0,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165180308587,Quest Pediatric Dentistry Lafayette,Closed,2025-09-03,2025-09-10,500.0,,,,,,False,,,,,,,0.0,11.0,0.0,0.0,0.0,,,,0.0
+TSYS,Seer Stevens,,SS05,39300983826032,Bona Tiles,Closed,2025-09-04,2025-09-10,500.0,,,,,,False,,,,,,,50.0,11.0,30.0,0.0,5.0,,,,0.0
+TSYS,John Ohodnicki,,JO06,39300983819474,El Bronco Ranch Market,Closed,2025-08-15,2025-11-25,500.0,,,,,,False,,,,,,,0.0,10.0,20.0,,,,,,
+TSYS,Martha Hernandez,,MH06,39300983818856,Maverick Snacks,Closed,2025-08-15,2026-01-05,500.0,2025-09-24,500.0,2026-01-21,,,False,,,,,,,50.0,10.0,10.0,17.0,5.0,,,,10.0
+TSYS,Martha Hernandez,,MH06,39300983817320,Ron's Discount Liquor,Closed,2025-08-06,2025-08-08,500.0,,,,,,False,,,,,,,,,25.0,,5.0,,,,7.0
+TSYS,Seer Stevens,,SS05,39300983815407,Prime Auto Body,Closed,2025-07-29,2026-02-11,500.0,2025-07-02,,,500.0,2025-07-09,True,100.0,2025-10-03,,,,,50.0,9.0,25.0,10.0,5.0,,,,10.0
+Fiserv,Seer Stevens,,SS05,510165181112442,Camelot Construction Inc,Closed,2025-07-28,2025-10-09,500.0,2025-08-04,500.0,2025-10-22,500.0,2025-07-09,True,100.0,2025-10-03,,,,,50.0,9.0,50.0,,5.0,,,,
+Fiserv,Seer Stevens,,SS05,510165181112426,Best Largo,Closed,2025-07-18,2025-09-12,500.0,2025-07-24,500.0,2025-09-24,500.0,2025-07-09,True,100.0,2025-10-03,,,,,0.0,9.0,50.0,0.0,5.0,,,,
+TSYS,Martha Hernandez,,MH06,39300983811570,LAFB Munchers,Closed,2025-07-15,2025-12-02,500.0,,,,500.0,2025-08-05,True,500.0,2026-02-20,,,,,79.0,9.0,10.0,17.0,5.0,,,,10.0
+Fiserv,Seer Stevens,,SS05,510165181112418,Monster Cuts Barbershop,Closed,2025-06-27,2025-11-04,500.0,2025-07-09,500.0,2025-11-21,,,False,,,,,,,50.0,8.0,50.0,0.0,,,,,
+Fiserv,Seer Stevens,,SS05,510165181112400,Kwik Stop Liquor,Closed,2025-06-26,2025-08-07,500.0,,,,,,False,,,,,,,50.0,8.0,50.0,0.0,5.0,,,,0.0
+TSYS,Nigel Westbury,,NW31,39300983806851,Grent Boutique,Closed,2025-06-26,2025-07-02,500.0,,,,,,False,,,,,,,75.0,8.0,25.0,0.0,0.0,,,,15.0
+TSYS,Gerald Simmons,,GS77,39300983806323,Memorial Liquor Store,Closed,2025-06-26,2025-08-21,500.0,2025-07-02,500.0,2025-08-21,,,False,,,,,,,95.0,8.0,25.0,0.0,0.0,,,,5.0
+TSYS,Gerald Simmons,,GS77,39300983806349,Memorial Food Mart,Closed,2025-06-26,2025-08-20,500.0,2025-07-02,500.0,2025-08-21,500.0,2025-07-09,True,500.0,2025-08-21,,,,,95.0,8.0,25.0,0.0,0.0,,,,5.0
+Fiserv,Seer Stevens,,SS05,510165181112392,Prime Auto Body,Closed,2025-06-23,2025-08-07,500.0,,,,,,False,,,,,,,50.0,8.0,50.0,10.0,5.0,,,,0.0
+Fiserv,Gerald Simmons,,GS77,510165180403123,The Colonels Cup Foundation,Closed,2025-06-23,2026-02-05,500.0,2025-06-24,500.0,2026-02-20,500.0,2025-07-09,True,500.0,2025-08-21,,,,,95.0,8.0,25.0,20.0,0.0,,,,0.0
+Fiserv,Seer Stevens,,SS05,510165181112301,Smog Masters A to Z,Closed,2025-06-10,2025-07-03,,,,,,,False,,,,,,,50.0,8.0,50.0,0.0,5.0,,,,0.0
+Fiserv,John Ohodnicki,,JO06,510165181112285,"Gambrell Enterprises, Inc.",Closed,2025-06-09,2025-10-08,500.0,,,,,,False,,,,,,,0.0,8.0,20.0,0.0,0.0,,,,0.0
+Fiserv,Steven Henriquez,,SH44,510165180204075,Abstract Masonry Restoration,Closed,2025-05-29,2025-08-13,500.0,,,,,,False,,,,,,,50.0,7.0,20.0,0.0,5.0,,,,
+Fiserv,David Akbarpour,,DA34,510165181112178,Rico Sabor Catracho 2,Closed,2025-05-22,2025-09-10,500.0,2025-07-03,500.0,2025-09-24,,,False,,,,,,,0.0,7.0,0.0,0.0,0.0,,,,0.0
+Fiserv,David Akbarpour,,DA34,510165181112160,Rico Sabor Catracho 1,Closed,2025-05-22,2025-08-19,500.0,,,,,,False,,,,,,,0.0,7.0,0.0,0.0,0.0,,,,0.0
+TSYS,Martha Hernandez,,MH06,39300983798637,Posadas Collectors Haven,Closed,2025-05-14,2025-10-01,500.0,,,,,,False,,,,,,,79.0,7.0,10.0,0.0,0.0,0.0,0.0,0.0,10.0
+Fiserv,Gerald Simmons,,GS77,510165181112061,Jacqueline Rickman,Closed,2025-05-08,2025-07-12,500.0,2025-05-20,500.0,2025-07-22,,,False,,,,,,,95.0,7.0,25.0,20.0,0.0,0.0,0.0,0.0,
+TSYS,Michael Wimberly,,MW42,39300983794313,1 Eddy Mechanic & Paint,Closed,2025-05-01,2025-08-28,500.0,2025-07-22,500.0,2025-09-24,,,False,,,,,,,79.0,7.0,0.0,0.0,5.0,,,,0.0
+Fiserv,Dan Smith,,DS60,510165181112004,McGinnis Mega Retail,Closed,2025-04-30,2025-09-16,500.0,2025-05-21,500.0,2025-10-22,,,False,,,,,,,0.0,6.0,0.0,0.0,0.0,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165181111980,Louis Yazoo Sales & Service LLC,Closed,2025-04-24,2025-08-07,500.0,2025-05-21,500.0,2025-08-21,,,False,,,,,,,0.0,,150.0,0.0,,,,,0.0
+TSYS,Bryan Hart,,BH89,39300983791137,Kava Wholesale,Declined,2025-04-21,,500.0,,,,,,False,,,,,,,50.0,,0.0,5.0,0.0,,,,15.0
+TSYS,Martha Hernandez,,MH06,39300983786707,Print 33,Closed,2025-04-01,2025-07-17,500.0,,,,,,False,,,,,,,79.0,6.0,10.0,0.0,0.0,,,,10.0
+TSYS,Luis Sanchez,,LS07,39300983785501,Wharton Deli Grocery Inc,Closed,2025-03-28,2025-04-22,500.0,,,,,,False,,,,,,,79.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Martha Hernandez,,MH06,510165181111915,Sound Master,Closed,2025-03-27,2025-11-14,,,,,,,False,,,,,,,79.0,5.0,10.0,0.0,0.0,,,,0.0
+Fiserv,Steven Henriquez,,SH44,510165180204059,SRS Collective LLC,Closed,2025-03-11,2025-04-30,500.0,2025-04-22,500.0,2025-05-21,,,False,,,,,,,10.0,5.0,0.0,10.0,5.0,,,,
+Fiserv,Dan Smith,,DS60,510165181111881,Fuster Medical Inc,Closed,2025-03-11,2025-07-07,,,,,,,False,,,,,,,79.0,5.0,25.0,10.0,0.0,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165180403107,Stone Alley Registration,Closed,2025-04-07,2025-04-28,500.0,,,,,,False,,,,,,,0.0,,50.0,0.0,0.0,,,,0.0
+TSYS,Martha Hernandez,,MH06,39300983779488,Janell's Massage Service LLC,Closed,2025-03-11,2025-06-23,500.0,2025-05-21,500.0,2025-07-22,,,False,,,,,,,79.0,5.0,10.0,0.0,0.0,,,,10.0
+TSYS,Michael Wimberly,,MW42,39300983775080,Woodz Hawg BBQ,Closed,2025-02-19,2025-11-20,500.0,2025-03-21,500.0,2025-11-21,,,False,,,,,,,79.0,4.0,10.0,0.0,0.0,,,,0.0
+TSYS,Aaron Ruppel,,AR43,39300983772665,Quest Pediatric Dentistry Opelousas,Closed,2025-02-07,2025-03-07,500.0,,,,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+TSYS,Aaron Ruppel,,AR43,39300983772533,Quest Pediatric Dentistry Lafayette,Closed,2025-02-07,2025-03-07,500.0,,,,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Seer Stevens,,SS05,510165181111808,Vivid Smoke Shop,Closed,2025-02-03,2025-04-09,500.0,,,,,,False,,,,,,,79.0,,0.0,0.0,0.0,,,,
+Fiserv,Seer Stevens,,SS05,510165181111725,Mazar Mediterranean Restaurant,Closed,2025-01-17,2025-02-17,1000.0,,,,,,False,,,,,,,0.0,,35.0,,,,,,
+TSYS,Dana Tamberelli,,DT26,39300983767467,Holiday INN Harrisburg East,Closed,2025-01-14,2025-11-27,500.0,,,,,,False,,,,,,,50.0,3.0,15.0,0.0,,,,,25.0
+Fiserv,Seer Stevens,,SS05,510165181111675,Darband Kebab House,Closed,2025-01-14,2026-01-06,500.0,2025-01-30,500.0,2026-01-21,,,False,,,,,,,0.0,3.0,25.0,0.0,0.0,,,,0.0
+Fiserv,Theodore Kramer,,TK95,510165180308579,Peace River Botanicals,Closed,2025-01-12,2025-07-24,500.0,2025-02-21,500.0,2025-08-21,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Martha Hernandez,,MH06,510165181111634,One More Taco LLC,Closed,2025-01-07,2025-07-17,500.0,2025-01-21,500.0,2025-08-21,,,False,,,,,,,79.0,3.0,20.0,0.0,0.0,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165181111493,Quest Pediatric Dentistry Opelousas,Closed,2024-12-20,2025-03-07,500.0,,,,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Aaron Ruppel,,AR43,510165181111501,Quest Pediatric Dentistry Lafayette,Closed,2024-12-20,2025-03-07,500.0,,,,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Luis Sanchez,,LS07,510165181111519,La Ola Azul Restaurante Mariscos,Closed,2024-12-20,2025-03-19,500.0,,,,,,False,,,,,,,139.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Jimmy Ferriss,,JF84,510165181111485,Mud Bugs of Leesville,Closed,2024-12-19,2025-03-21,1000.0,2025-02-21,1000.0,2025-02-21,,,False,,,,,,,79.0,2.0,25.0,0.0,0.0,,,,0.0
+Fiserv,Etajah Penaso,,EP78,510165180308561,Elev802 Vegas,Closed,2024-12-19,2025-05-27,500.0,2025-01-21,500.0,2025-06-23,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+Fiserv,Jimmy Ferriss,,JF84,510165181111402,Taqueria El Centenario II LLC,Closed,2024-12-05,2025-08-29,500.0,2025-02-21,500.0,2025-09-24,,,False,,,,,,,79.0,2.0,25.0,0.0,5.0,,,,0.0
+Fiserv,Gerald Simmons,,GS75,510165181111386,Fairburn Tire,Closed,2024-11-21,2025-02-20,,,,,,,False,,,,,,,95.0,1.0,25.0,20.0,,,,,
+Fiserv,Gerald Simmons,,GS77,510165180403099,FNF Hot Burger,Closed,2024-11-19,2025-05-06,500.0,,,,,,False,,,,,,,95.0,1.0,25.0,20.0,0.0,,,,
+Fiserv,Dan Smith,,DS60,510165181111378,McGinnis Mega Retail INC,Closed,2024-11-18,2025-06-06,500.0,2024-12-20,500.0,2025-06-23,,,False,,,,,,,79.0,1.0,0.0,0.0,0.0,,,,
+Fiserv,David Akbarpour,,DA34,510165181111352,Emerald Spa-2,Closed,2024-11-15,2025-07-03,500.0,,,,,,False,,,,,,,79.0,,0.0,0.0,0.0,,,,
+Fiserv,Seer Stevens,,SS05,510165181111238,Rhythms of the village,Closed,2024-10-28,2025-01-13,500.0,2024-11-22,500.0,2025-01-21,,,False,,,,,,,,,,,,,,,
+Fiserv,Gerald Simmons,,GS75,510165181110446,Hossanna Flowers Gift Shop,Closed,2024-10-01,2024-10-10,400.0,2024-06-21,400.0,2024-07-20,,,False,,,,,,,95.0,,,,,,,,
+Fiserv,Gabriel Hernandez,,GH40,510165181111196,Paqueteria Latina - Fontana,Closed,2024-10-23,2025-06-27,500.0,2024-11-12,500.0,2025-07-22,,,False,,,,,,,199.0,12.0,50.0,0.0,0.0,,,,
+Fiserv,Gabriel Hernandez,,GH40,510165181111113,Paqueteria Latina - Northridge,Closed,2024-10-18,2025-06-27,500.0,2024-11-12,500.0,2025-07-22,,,False,,,,,,,199.0,12.0,50.0,,,,,,
+Fiserv,Gabriel Hernandez,,GH40,510165181111105,Paqueteria Latina - Los Angeles,Closed,2024-10-18,2025-06-27,500.0,2024-11-12,500.0,2025-07-22,,,False,,,,,,,199.0,12.0,50.0,0.0,0.0,,,,
+TSYS,David Akbarpour,,DA34,39300983750174,Geek Guys Phone Repair,Closed,2024-10-06,2025-07-17,500.0,,,,,,False,,,,,,,0.0,,0.0,0.0,0.0,,,,0.0
+TSYS,David Akbarpour,,DA34,39300983750505,Zee Phone Repair & Electronics,Closed,2024-10-08,2025-07-17,500.0,2024-12-26,500.0,2025-07-03,,,False,,,,,,,0.0,,0.0,,0.0,,,,
+TSYS,David Akbarpour,,DA34,39300983749820,Zee Phone Repair & Electronics,Closed,2024-10-03,2025-07-17,500.0,,,,,,False,,,,,,,0.0,,0.0,,0.0,,,,0.0
+Fiserv,Dana Tamberelli,,DT26,510165181110834,Surestay Plus By Best Western Brandy Wine,Closed,2024-08-28,2025-10-01,500.0,2024-12-20,,,,,False,,,,,,,0.0,10.0,0.0,0.0,,,,,
+Fiserv,Dana Tamberelli,,DT26,510165181110974,Holiday Inn Harrisburg East,Closed,2024-09-18,2024-10-10,500.0,,,,,,False,,,,,,,,,,,,,,,
+TSYS,Dana Tamberelli,,DT26,39300983746206,Surestay Plus By Best Western Brandy Wine,Closed,2024-09-23,2025-05-07,500.0,2024-12-26,500.0,2025-06-23,,,False,,,,,,,95.0,11.0,0.0,0.0,0.0,,,,25.0
+Fiserv,Dana Tamberelli,,DT26,510165181110958,Hampton Inn Brattleboro,Closed,2024-09-16,2024-10-10,500.0,,,,,,False,,,,,,,,,,,,,,,
+Fiserv,Gerald Simmons,,GS75,510165181110933,Tow Smart Towing,Closed,2024-09-16,2024-11-11,500.0,2024-10-18,500.0,2024-11-22,,,False,,,,,,,95.0,,,,,,,,
+Fiserv,Dan Smith,,DS60,510165181110925,Executive Property Management INC,Closed,2024-09-11,2025-08-07,500.0,2024-11-22,500.0,2025-08-21,,,False,,,,,,,79.0,11.0,20.0,17.0,0.0,,,,
+Fiserv,Steven Saban,,SS77,510165181110792,"Bonnie's Loft, SBS",Closed,2024-08-22,2025-10-01,500.0,2024-11-22,,,,,False,,,,,,,79.0,10.0,0.0,0.0,0.0,,,,
+Fiserv,Jason Hardiman,,JH37,510165180403073,Eurotech Auto Repair,Closed,2024-08-14,2024-09-24,500.0,2024-09-21,500.0,2024-10-18,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110743,United Auto Glass 1 INC,Closed,2024-08-11,2025-08-07,500.0,2024-10-18,500.0,2025-08-21,,,False,,,,,,,79.0,10.0,20.0,14.0,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110768,United Auto Glass 3 INC,Closed,2024-08-14,2025-08-07,500.0,,,,,,False,,,,,,,79.0,10.0,20.0,14.0,,,,,
+Fiserv,David Akbarpour,,AR43,510165181110701,Hybrid Battery Solutions,Closed,2024-08-06,2024-11-06,500.0,2024-08-15,500.0,2024-11-22,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Aaron Ruppel,,AR43,510165181110651,Golden Triangle Internal Medicine,Closed,2024-08-05,2025-04-09,500.0,2024-11-22,500.0,2025-05-21,,,False,,,,,,,0.0,,0.0,0.0,,,,,0.0
+Fiserv,David Akbarpour,,DA34,510165181110644,B & H Tax & Professional Services LLC,Closed,2024-08-01,2025-03-05,500.0,2024-08-15,500.0,2025-03-21,,,False,,,,,,,79.0,,25.0,,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110636,Cloud Smoke Shop,Closed,2024-07-31,2025-10-15,500.0,2024-08-16,,,,,False,,,,,,,79.0,9.0,25.0,0.0,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110677,Reynolds Janitorial & Carpet Cleaning Service 2,Closed,2024-08-05,2025-03-05,500.0,,,,,,False,,,,,,,79.0,9.0,25.0,17.0,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110685,Reynolds Janitorial & Carpet Cleaning Service 1,Closed,2024-08-05,2025-03-05,500.0,,,,,,False,,,,,,,79.0,9.0,25.0,17.0,,,,,
+Fiserv,Dan Smith,,DS60,510165181110560,Rick's Real Grilled BBQ,Closed,2024-07-10,2024-12-19,500.0,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110545,Ehecatl LLC,Closed,2024-07-09,2025-04-08,500.0,,,,,,False,,,,,,,79.0,9.0,25.0,14.0,,,,,
+Fiserv,Jimmy Ferriss,,JF84,510165181110529,Rosita's Taqueria,Closed,2024-06-28,2024-11-06,500.0,2024-07-27,500.0,2024-07-27,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Jimmy Ferriss,,JF84,510165181110479,Taqueria & Refresqueria Rosita's,Closed,2024-06-24,2024-11-06,500.0,2024-08-26,500.0,2024-08-26,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110438,Super 1 Auto Glass 3,Closed,2024-06-14,2025-12-03,500.0,2024-07-27,,,,,False,,,,,,,50.0,8.0,25.0,0.0,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110420,Super 1 Auto Glass 2,Closed,2024-06-14,2025-12-03,500.0,2024-07-27,,,,,False,,,,,,,50.0,8.0,25.0,17.0,,,,,
+Fiserv,David Akbarpour,,DA34,510165181110412,Super 1 Auto Glass 1,Closed,2024-06-14,2025-12-03,500.0,2024-07-27,,,,,False,,,,,,,50.0,8.0,25.0,17.0,,,,,
+Fiserv,Stephen Sorenson,,SS80,510165181110388,Maplecrest Meats,Closed,2024-05-30,2025-11-04,,,,,,,False,,,,,,,0.0,7.0,25.0,,,,,,
+Fiserv,Dan Van Winkle,,DV74,510165181110370,Al-Ha-Esh Kosher Grill,Closed,2024-05-29,2024-06-04,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110339,Grand Palace Events,Closed,2024-05-15,2024-10-02,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Aaron Ruppel,,AR43,510165181110305,Color Me Happy Hair Studio,Closed,2024-05-05,2024-07-02,300.0,2024-06-29,300.0,2024-07-27,,,False,,,,,,,,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110255,Quick Lube and Maintenance LLC,Closed,2024-04-30,2024-08-13,,,,,,,False,,,,,,,75.0,,,,,,,,
+Fiserv,Aaron Ruppel,,AR43,510165180308538,Fintech AF LLC,Closed,2024-04-12,2024-09-04,300.0,2024-06-29,300.0,2024-10-23,,,False,,,,,,,0.0,,,,,,,,
+Fiserv,Chris Azizian,,CA10,510165181110172,Korean Auto Wrecking,Closed,2024-04-05,2025-02-27,,,,,,,False,,,,,,,0.0,,10.0,0.0,,,,,
+Fiserv,Chris Azizian,,CA10,510165181110164,Korean Auto Parts Dismantling and Sales,Closed,2024-04-03,2024-07-01,,,,,,,False,,,,,,,0.0,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110115,San Antonio Catering,Closed,2024-03-28,2024-08-20,,,,,,,False,,,,,,,75.0,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110073,Oh My Taco,Closed,2024-03-28,2024-10-16,,,,,,,False,,,,,,,75.0,,,,,,,,
+Fiserv,Martha Hernandez,,MH06,510165181110024,Holguin Cleaners LLC,Closed,2024-03-22,2025-11-04,,,,,,,False,,,,,,,75.0,5.0,25.0,0.0,0.0,,,,
+Fiserv,Chris Del Grande,,CD22,510165181110065,A Cut Above The Falls,Closed,2024-03-26,2024-08-13,,,,,,,False,,,,,,,0.0,,,,,,,,
+Fiserv,Steven Henriquez,,01SH,510165181110016,D1 Automotive Services,Closed,2024-03-21,2024-06-10,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Aimee Johnsen,,AM32,510165181110149,Smart View Properties,Closed,2024-04-01,2024-10-16,,,,,,,False,,,,,,,,,,,,,,,
+Fiserv,Steven Henriquez,,SH44,510165181109992,Avila's Services,Closed,2024-03-15,2024-06-10,,,,,,,False,,,,,,,79.0,,,,,,,,
+Fiserv,Krista Barnes,,KB39,510165180308520,WE Do SEO LLC,Closed,2024-02-22,2024-02-23,,,,,,,False,,,,,,,0.0,,,,,,,,
+Fiserv,,,MH06,,Agent Account Charges (Do Not Delete),,2023-11-28,,0.0,,0.0,,,,False,,,,,,,0.0,,,,,,,,
+Fiserv,Chris Azizian,,CA11,510165181109760,CARNIVAL RESTAURANT,Closed,2023-11-21,2025-10-13,,,,,,,False,,,,,,,50.0,1.0,12.0,0.0,,,,,
